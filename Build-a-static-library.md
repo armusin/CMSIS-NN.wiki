@@ -24,11 +24,11 @@ In CMSIS-NN directory, create a directory and browse into it
 
 `mkdir build; cd build`
 
-In CMSIS-NN/build directory run cmake for gcc
+In CMSIS-NN/build directory, run cmake for gcc
 
 `cmake .. -DCMAKE_TOOLCHAIN_FILE=../../ethos-u-core-platform/cmake/toolchain/arm-none-eabi-gcc.cmake -DTARGET_CPU=cortex-m55`
 
-and build the library
+and build the static library
 
 `make`
 
