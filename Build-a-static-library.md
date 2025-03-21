@@ -1,5 +1,4 @@
 ## Install GCC toolchain
-
 Navigate to the home directory
 
 `cd ~`
@@ -21,7 +20,6 @@ Move to /opt (optional but recommended)
 `source ~/.bashrc`
 
 ## Build the library
-
 In CMSIS-NN directory, create a directory and browse into it
 
 `mkdir build; cd build`
@@ -33,3 +31,6 @@ In CMSIS-NN/build directory run cmake for gcc
 and build the library
 
 `make`
+
+## References
+https://github.com/armusin/CMSIS-NN?tab=readme-ov-file#building-cmsis-nn-as-a-library
