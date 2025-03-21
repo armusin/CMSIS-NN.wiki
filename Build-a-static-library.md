@@ -1,4 +1,4 @@
-# Build a staic library
+## Install GCC toolchain
 
 Navigate to the home directory
 
@@ -19,6 +19,8 @@ Move to /opt (optional but recommended)
 `echo 'export PATH=/opt/arm-gcc/bin:$PATH' >> ~/.bashrc`
 
 `source ~/.bashrc`
+
+## Build the library
 
 In CMSIS-NN directory, create a directory and browse into it
 
